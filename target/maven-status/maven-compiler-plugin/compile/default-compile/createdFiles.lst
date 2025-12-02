@@ -1,0 +1,8 @@
+es/dam/streamingcatalog/repository/EstudioRepository.class
+es/dam/streamingcatalog/App.class
+es/dam/streamingcatalog/HibernateUtil.class
+es/dam/streamingcatalog/model/Estudio.class
+es/dam/streamingcatalog/repository/CriticaRepository.class
+es/dam/streamingcatalog/model/Pelicula.class
+es/dam/streamingcatalog/model/Critica.class
+es/dam/streamingcatalog/repository/PeliculaRepository.class
